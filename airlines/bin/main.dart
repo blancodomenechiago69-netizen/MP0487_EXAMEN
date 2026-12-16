@@ -157,8 +157,9 @@ void viewAvailableFlights(List<Flight> flights) {
   if (flights.isEmpty) {
     print(AppConstants.noFlightsMessage);
   } else {
+    // ignore: unused_local_variable
     for (var flight in flights) {
-      print(flight);
+      print(flights);
       break;
     }
   }
